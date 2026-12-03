@@ -119,5 +119,4 @@ The exported GeoJSON layers were visualized in the ArcGIS Online Map Viewer ([Tr
 
 1. Scientific Reports (2023): https://www.nature.com/articles/s41598-023-49877-6
 2. ACM Digital Library: https://dl.acm.org/doi/epdf/10.1145/3493287.3493291
-3. Scientific Reports (2024): https://www.nature.com/articles/s41598-024-64031-6
-4. mediaTUM, Technical University of Munich: https://mediatum.ub.tum.de/doc/1738472/document.pdf#page=11
+3. mediaTUM, Technical University of Munich: https://mediatum.ub.tum.de/doc/1738472/document.pdf#page=11
